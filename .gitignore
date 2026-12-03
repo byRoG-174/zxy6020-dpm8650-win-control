@@ -7,3 +7,5 @@
 .vs/
 
 *.res
+
+.vscode/
