@@ -1,2 +1,3 @@
-﻿# Lab PSU Control (MingHe ZXY6005S/6020S & JUNTEK DPM86xx)
-Lightweight Windows desktop utility for controlling MingHe and JUNTEK programmable DC power supplies over UART/COM port.
+﻿# Lab PSU Control (MingHe ZXY60xx & JUNTEK DPM86xx)
+![Main Interface](screenshot.png)
+Standalone Windows utility for controlling MingHe and JUNTEK power supplies.
